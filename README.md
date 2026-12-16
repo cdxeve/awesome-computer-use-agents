@@ -90,6 +90,7 @@ Contributions welcome! Please open a PR.
 | **Manus** | 2025 | Product | [Website](https://manus.im) |
 | **Agent SDK** (Anthropic) | 2025 | Product | [Docs](https://platform.claude.com/docs/en/agent-sdk/overview) |
 | **LLM-in-Sandbox** | 2026 | Paper + Code | [Paper](https://arxiv.org/abs/2601.16206) · [GitHub](https://github.com/llm-in-sandbox/llm-in-sandbox) |
+| **Orkas** | 2026 | Open Source | [Website](https://orkas.ai/?source=gh_cdxeve) · [GitHub](https://github.com/Orkas-AI/Orkas) |
 
 ### Personal AI Assistants
 
