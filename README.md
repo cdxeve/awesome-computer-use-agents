@@ -53,6 +53,7 @@ Contributions welcome! Please open a PR.
 | **ChatGPT** | 2022 | Product | [Website](https://chatgpt.com) |
 | **Cursor** | 2024 | Product | [Website](https://cursor.com) |
 | **Aider** | 2024 | Open Source | [GitHub](https://github.com/aider-ai/aider) |
+| ReMynd | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent on the free plan. | Productivity | [remyndai.com](https://remyndai.com) |
 
 ### Autonomous Coding Agents
 
