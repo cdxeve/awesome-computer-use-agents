@@ -152,6 +152,7 @@ Contributions welcome! Please open a PR.
 | **AndroidWorld** | Mobile (Android) | 2024 | [Paper](https://arxiv.org/abs/2405.14573) |
 | **TheAgentCompany** | Multi-tool (company sim) | 2024 | [Paper](https://arxiv.org/abs/2412.14161) · [Website](https://the-agent-company.com/) |
 | **Terminal-Bench** | CLI tasks (diverse) | 2026 | [Paper](https://arxiv.org/abs/2601.11868) · [Website](https://www.tbench.ai/) |
+| **TickCUA Boards** | Real-time web GUI memory and grounding | 2026 | [Paper](https://arxiv.org/abs/2612.44286) · [GitHub](https://github.com/sunggukcha/tickcua) · [Dataset](https://huggingface.co/datasets/sungguk/TickCUA-Boards) · [Demo](https://sunggukcha.github.io/tickcua/) |
 
 ---
 
